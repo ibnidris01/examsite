@@ -1,0 +1,25 @@
+<!doctype html>
+<html>
+
+<head>
+    <meta charset="utf-8">
+    <title>Add Question</title>
+     <link rel="stylesheet" href="static/css/style.css">
+</head>
+
+<body class="p-4">
+    <div class="container">
+        <h3>Add Question - {{ department }} / {{ subject }}</h3>
+        <form method="POST">
+            <div class="mb-2"><label>Question</label><input class="form-control" name="question" required></div>
+            <div class="mb-2"><label>Option A</label><input class="form-control" name="option_a"></div>
+            <div class="mb-2"><label>Option B</label><input class="form-control" name="option_b"></div>
+            <div class="mb-2"><label>Option C</label><input class="form-control" name="option_c"></div>
+            <div class="mb-2"><label>Option D</label><input class="form-control" name="option_d"></div>
+            <div class="mb-2"><label>Correct (A/B/C/D)</label><input class="form-control" name="correct_answer"
+                    maxlength="1" required></div><button class="btn-success">Save</button>
+        </form>
+    </div>
+</body>
+
+</html>
